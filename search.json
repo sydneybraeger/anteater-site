@@ -1,0 +1,65 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "The Giant Anteater Fact Book",
+    "section": "",
+    "text": "The giant anteater is one of the strangest-looking mammals on Earth: a long tube-shaped snout, a bushy tail almost as long as its body, and front claws big enough to rip open a termite mound made of dirt as hard as concrete. It lives in the grasslands, savannas, and forests of Central and South America, and it spends most of its waking life doing one thing: eating insects.\n\n\n\n\n\n\nNoteQuick ID Card\n\n\n\n\n\n\nTrait\nGiant Anteater\n\n\n\n\nScientific name\nMyrmecophaga tridactyla\n\n\nRange\nCentral & South America\n\n\nLength (incl. tail)\nUp to ~2 m (about 7 ft)\n\n\nWeight\nRoughly 18–40 kg (40–90 lb)\n\n\nDiet\nAnts and termites\n\n\nTeeth\nNone\n\n\nConservation status\nVulnerable (IUCN)"
+  },
+  {
+    "objectID": "index.html#meet-the-anteater",
+    "href": "index.html#meet-the-anteater",
+    "title": "The Giant Anteater Fact Book",
+    "section": "",
+    "text": "The giant anteater is one of the strangest-looking mammals on Earth: a long tube-shaped snout, a bushy tail almost as long as its body, and front claws big enough to rip open a termite mound made of dirt as hard as concrete. It lives in the grasslands, savannas, and forests of Central and South America, and it spends most of its waking life doing one thing: eating insects.\n\n\n\n\n\n\nNoteQuick ID Card\n\n\n\n\n\n\nTrait\nGiant Anteater\n\n\n\n\nScientific name\nMyrmecophaga tridactyla\n\n\nRange\nCentral & South America\n\n\nLength (incl. tail)\nUp to ~2 m (about 7 ft)\n\n\nWeight\nRoughly 18–40 kg (40–90 lb)\n\n\nDiet\nAnts and termites\n\n\nTeeth\nNone\n\n\nConservation status\nVulnerable (IUCN)"
+  },
+  {
+    "objectID": "index.html#the-toolkit",
+    "href": "index.html#the-toolkit",
+    "title": "The Giant Anteater Fact Book",
+    "section": "The Toolkit",
+    "text": "The Toolkit\n\nTongueClawsNoseStomach\n\n\nThe anteater’s tongue can reach about 60 cm (2 ft) long and is covered in tiny backward-facing spines and sticky saliva. It can flick in and out up to 150 times per minute.\n\n\nThe front claws are around 10 cm (4 in) long. To keep them sharp, anteaters walk on their knuckles, folding the claws inward, which gives them a shuffling walk.\n\n\nIts eyesight is poor, but its sense of smell is estimated to be about 40 times stronger than a human’s. That’s how it finds nests.\n\n\nWith no teeth, the anteater relies on its muscular stomach (and swallowed bits of sand and grit) to grind up its food."
+  },
+  {
+    "objectID": "index.html#how-many-ants-is-that",
+    "href": "index.html#how-many-ants-is-that",
+    "title": "The Giant Anteater Fact Book",
+    "section": "How Many Ants Is That?",
+    "text": "How Many Ants Is That?\nA giant anteater can eat around 30,000 ants and termites per day. Drag the slider to see how that adds up.\n\nviewof days = Inputs.range([1, 365], {value: 7, step: 1, label: \"Number of days\"})\n\n\n\n\n\n\n\nmd`In **${days}** day${days === 1 ? \"\" : \"s\"}, one giant anteater could eat about **${(days * 30000).toLocaleString()}** insects.`"
+  },
+  {
+    "objectID": "index.html#the-polite-predator",
+    "href": "index.html#the-polite-predator",
+    "title": "The Giant Anteater Fact Book",
+    "section": "The Polite Predator",
+    "text": "The Polite Predator\nYou’d think an animal that eats 30,000 insects a day would wipe out every nest it finds. It doesn’t. An anteater usually feeds at a single nest for only about a minute before moving on, before the soldier ants start biting back. Because it never destroys the whole colony, the nest recovers and the anteater can come back to it later. It’s basically sustainable farming."
+  },
+  {
+    "objectID": "index.html#life-of-an-anteater",
+    "href": "index.html#life-of-an-anteater",
+    "title": "The Giant Anteater Fact Book",
+    "section": "Life of an Anteater",
+    "text": "Life of an Anteater\n\nSleep: Anteaters can sleep up to 15 hours a day, curled up with their bushy tail draped over them like a blanket.\nBody temperature: Around 33 °C (91 °F), one of the lowest of any land mammal, which helps them save energy on a low-calorie diet.\nBabies: A mother has a single pup after roughly a six-month pregnancy. The pup rides on her back, and its stripe lines up with hers as camouflage.\nDefense: Usually shy, but when cornered it rears up on its hind legs and swings those claws. Even jaguars think twice."
+  },
+  {
+    "objectID": "index.html#the-anteater-family",
+    "href": "index.html#the-anteater-family",
+    "title": "The Giant Anteater Fact Book",
+    "section": "The Anteater Family",
+    "text": "The Anteater Family\nThere are four living anteater species:\n\n\n\n\n\n\n\n\nSpecies\nSize\nFun fact\n\n\n\n\nGiant anteater\nLargest, up to ~2 m\nLives mostly on the ground\n\n\nNorthern tamandua\nMedium\nClimbs trees with a grasping tail\n\n\nSouthern tamandua\nMedium\nNicknamed “stinker of the forest” for its strong odor\n\n\nSilky (pygmy) anteater\nTiny, under 0.5 kg\nLives almost entirely in trees\n\n\n\nAnteaters’ closest living relatives are sloths. Both belong to the order Pilosa."
+  },
+  {
+    "objectID": "index.html#test-yourself",
+    "href": "index.html#test-yourself",
+    "title": "The Giant Anteater Fact Book",
+    "section": "Test Yourself",
+    "text": "Test Yourself\nClick each question to reveal the answer.\n\n\n\n\n\n\nTipHow many teeth does a giant anteater have?\n\n\n\n\n\nZero. It swallows insects whole and lets its stomach do the grinding.\n\n\n\n\n\n\n\n\n\nTipWhy does an anteater walk on its knuckles?\n\n\n\n\n\nTo protect its long front claws and keep them sharp for digging and defense.\n\n\n\n\n\n\n\n\n\nTipWhy doesn’t an anteater destroy the nests it eats from?\n\n\n\n\n\nIt only feeds for about a minute per nest, so the colony survives and can be visited again.\n\n\n\n\n\n\n\n\n\nTipWhat animal group are anteaters most closely related to?\n\n\n\n\n\nSloths. Both are in the order Pilosa.\n\n\n\n\nBuilt with Quarto by Sydney Braeger."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  }
+]
