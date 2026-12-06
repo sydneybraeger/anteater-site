@@ -1,0 +1,110 @@
+---
+title: "The Giant Anteater Fact Book"
+subtitle: "Everything you never knew you needed to know about *Myrmecophaga tridactyla*"
+toc: true
+---
+
+## Meet the Anteater
+
+The **giant anteater** is one of the strangest-looking mammals on Earth: a long tube-shaped snout, a bushy tail almost as long as its body, and front claws big enough to rip open a termite mound made of dirt as hard as concrete. It lives in the grasslands, savannas, and forests of **Central and South America**, and it spends most of its waking life doing one thing: eating insects.
+
+::: {.callout-note}
+## Quick ID Card
+| Trait | Giant Anteater |
+|---|---|
+| Scientific name | *Myrmecophaga tridactyla* |
+| Range | Central & South America |
+| Length (incl. tail) | Up to ~2 m (about 7 ft) |
+| Weight | Roughly 18–40 kg (40–90 lb) |
+| Diet | Ants and termites |
+| Teeth | None |
+| Conservation status | Vulnerable (IUCN) |
+:::
+
+## The Toolkit
+
+::: {.panel-tabset}
+
+### Tongue
+
+The anteater's tongue can reach about **60 cm (2 ft)** long and is covered in tiny backward-facing spines and sticky saliva. It can flick in and out up to **150 times per minute**.
+
+### Claws
+
+The front claws are around **10 cm (4 in)** long. To keep them sharp, anteaters **walk on their knuckles**, folding the claws inward, which gives them a shuffling walk.
+
+### Nose
+
+Its eyesight is poor, but its sense of smell is estimated to be about **40 times stronger than a human's**. That's how it finds nests.
+
+### Stomach
+
+With no teeth, the anteater relies on its muscular stomach (and swallowed bits of sand and grit) to grind up its food.
+
+:::
+
+## How Many Ants Is That?
+
+A giant anteater can eat around **30,000 ants and termites per day**. Drag the slider to see how that adds up.
+
+```{ojs}
+//| echo: false
+viewof days = Inputs.range([1, 365], {value: 7, step: 1, label: "Number of days"})
+```
+
+```{ojs}
+//| echo: false
+md`In **${days}** day${days === 1 ? "" : "s"}, one giant anteater could eat about **${(days * 30000).toLocaleString()}** insects.`
+```
+
+## The Polite Predator
+
+You'd think an animal that eats 30,000 insects a day would wipe out every nest it finds. It doesn't. An anteater usually feeds at a single nest for **only about a minute** before moving on, before the soldier ants start biting back. Because it never destroys the whole colony, the nest recovers and the anteater can come back to it later. It's basically sustainable farming.
+
+## Life of an Anteater
+
+- **Sleep:** Anteaters can sleep up to **15 hours a day**, curled up with their bushy tail draped over them like a blanket.
+- **Body temperature:** Around **33 °C (91 °F)**, one of the lowest of any land mammal, which helps them save energy on a low-calorie diet.
+- **Babies:** A mother has a single pup after roughly a six-month pregnancy. The pup **rides on her back**, and its stripe lines up with hers as camouflage.
+- **Defense:** Usually shy, but when cornered it rears up on its hind legs and swings those claws. Even jaguars think twice.
+
+## The Anteater Family
+
+There are four living anteater species:
+
+| Species | Size | Fun fact |
+|---|---|---|
+| Giant anteater | Largest, up to ~2 m | Lives mostly on the ground |
+| Northern tamandua | Medium | Climbs trees with a grasping tail |
+| Southern tamandua | Medium | Nicknamed "stinker of the forest" for its strong odor |
+| Silky (pygmy) anteater | Tiny, under 0.5 kg | Lives almost entirely in trees |
+
+Anteaters' closest living relatives are **sloths**. Both belong to the order **Pilosa**.
+
+## Test Yourself
+
+Click each question to reveal the answer.
+
+::: {.callout-tip collapse="true"}
+## How many teeth does a giant anteater have?
+**Zero.** It swallows insects whole and lets its stomach do the grinding.
+:::
+
+::: {.callout-tip collapse="true"}
+## Why does an anteater walk on its knuckles?
+To **protect its long front claws** and keep them sharp for digging and defense.
+:::
+
+::: {.callout-tip collapse="true"}
+## Why doesn't an anteater destroy the nests it eats from?
+It only feeds for **about a minute** per nest, so the colony survives and can be visited again.
+:::
+
+::: {.callout-tip collapse="true"}
+## What animal group are anteaters most closely related to?
+**Sloths.** Both are in the order Pilosa.
+:::
+
+---
+
+*Built with [Quarto](https://quarto.org) by Sydney Braeger.*
